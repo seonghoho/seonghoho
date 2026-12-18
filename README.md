@@ -9,7 +9,6 @@
 ### 💼 Experience
 - **플랜티엠** · Frontend Developer (2026.03 ~ )
   - 매거진 구독 서비스 개발
-  - Nuxt3 서비스의 Next.js 통합 마이그레이션, SEO·초기 로딩 성능 개선
 - **코드넛** · Frontend Developer (2024.08 ~ 2026.02)
   - 에듀테크 서비스 프론트엔드 개발
 - **삼성 청년 SW 아카데미 10기** 우수 수료 (2023.07 ~ 2024.06)
@@ -38,5 +37,5 @@
 **Main** React · Next.js · TypeScript · Vue · Nuxt  
 **State** React Query · Zustand · Pinia  
 **Style** Tailwind · SCSS  
-**Etc** Capacitor · Storybook · SQLD
+**Etc** Capacitor · Storybook · SQLD · 정보처리기사
 
